@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ECLIPSE-ARCHIVO</title>
+<style>
+*{box-sizing:border-box}
+body{
+ background:#08090d;
+ color:#ddd;
+ font-family:monospace;
+ text-align:center;
+ padding:35px 18px;
+}
+.sun{
+ font-size:95px;
+ color:#eee;
+ margin:35px 0;
+ text-shadow:0 0 25px #aaa;
+}
+h1{letter-spacing:7px;font-size:25px}
+.line{height:1px;background:#444;margin:30px auto;max-width:450px}
+p{color:#999;line-height:1.8}
+input{
+ background:#111;
+ border:1px solid #555;
+ color:white;
+ padding:13px;
+ width:210px;
+}
+button{
+ background:#ddd;
+ color:#08090d;
+ border:0;
+ padding:13px 20px;
+ cursor:pointer;
+}
+#result{margin-top:25px;color:#eee}
+footer{margin-top:90px;color:#444;font-size:11px}
+</style>
+</head>
+<body>
+
+<div class="sun">☼</div>
+
+<h1>ECLIPSE-ARCHIVO</h1>
+
+<div class="line"></div>
+
+<p>NO TODO LO QUE VES ES LO QUE EXISTE.</p>
+
+<p>El primer registro ha sido encontrado.</p>
+
+<p>Para continuar, debes responder:</p>
+
+<h2>¿QUÉ DESAPARECE CUANDO LE DAS NOMBRE?</h2>
+
+<input id="answer" placeholder="Escribe tu respuesta">
+<button onclick="check()">ENVIAR</button>
+
+<div id="result"></div>
+
+<footer>
+REGISTRO 001 — ARCHIVO CLASIFICADO
+</footer>
+
+<script>
+function check(){
+ let a=document.getElementById("answer").value
+ .trim().toLowerCase();
+ if(a==="el misterio"){
+  document.getElementById("result").innerText=
+  "REGISTRO ACEPTADO. BUSCA: U29tYnJh";
+ }else{
+  document.getElementById("result").innerText=
+  "RESPUESTA INCORRECTA. SIGUE INVESTIGANDO.";
+ }
+}
+</script>
+
+</body>
+</html>
