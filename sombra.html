@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>REGISTRO 002</title>
+<style>
+body{
+ background:#050609;
+ color:#ddd;
+ font-family:monospace;
+ text-align:center;
+ padding:35px 15px;
+}
+.symbol{
+ font-size:90px;
+ margin:55px 0 30px;
+ text-shadow:0 0 25px white;
+}
+h1{letter-spacing:6px}
+p{color:#888;line-height:2}
+hr{border:0;border-top:1px solid #333;margin:30px}
+input{
+ background:#111;
+ border:1px solid #555;
+ color:white;
+ padding:15px;
+ width:65%;
+}
+button{
+ padding:15px;
+ border:0;
+ background:#ddd;
+ color:#000;
+}
+#result{margin:30px;color:white}
+footer{margin-top:100px;color:#444}
+</style>
+</head>
+<body>
+
+<div class="symbol">☽</div>
+
+<h1>REGISTRO 002</h1>
+<hr>
+
+<p>HAS ENCONTRADO LA SOMBRA.</p>
+
+<p>Pero todavía no comprendes el mensaje.</p>
+
+<p>Resuelve el siguiente enigma:</p>
+
+<h2>CUANTO MÁS LUZ HAY,<br>MENOS DE MÍ PUEDES VER.</h2>
+
+<p>¿QUÉ SOY?</p>
+
+<input id="answer" placeholder="Tu respuesta">
+<button onclick="check()">DESCIFRAR</button>
+
+<div id="result"></div>
+
+<footer>
+ECLIPSE-ARCHIVO // EXPEDIENTE 002
+</footer>
+
+<script>
+function check(){
+ const a=document.getElementById("answer")
+ .value.trim().toLowerCase();
+
+ if(a==="sombra"){
+ document.getElementById("result").innerHTML=
+ "ACCESO CONCEDIDO.<br>TERCER REGISTRO: 003<br>LA CLAVE ES: U1RBUg==";
+ }else{
+ document.getElementById("result").innerText=
+ "ACCESO DENEGADO. SIGUE BUSCANDO.";
+ }
+}
+</script>
+
+</body>
+</html>
